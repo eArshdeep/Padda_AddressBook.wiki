@@ -1,1 +1,0 @@
-Documentation viewable [here](https://earshdeep.github.io/Padda_AddressBook/).
